@@ -7,3 +7,5 @@
 - `/colorscores remove <color>`
 
 - `/colorscores list`
+
+owner forgor how it works
