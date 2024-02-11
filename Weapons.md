@@ -26,7 +26,7 @@ Chagers charge with the `Use Item/Place Block` keybind. Chargers charge, the lon
 
 ### Dualies
 
-Dualies are used with the `Use Item/Place Block` keybind, Dualie Dodge Rolls are used when jumping. Dualies are weapons that are meant to be used both in the main and off hand, their the only weapon than can increse their stats by double wielding, when jumping while shooting with dualies, a player performs a dodge roll, quickly moving them a short distance
+Dualies are used with the `Use Item/Place Block` keybind, Dualie Dodge Rolls are used when jumping while shooting and moving. Dualies are weapons that are meant to be used both in the main and off hand, their the only weapon than can increse their stats by double wielding, when jumping while shooting with dualies, a player performs a dodge roll, quickly moving them a short distance
 
 ### Sloshers
 
@@ -46,4 +46,4 @@ Sub Weapons are used with the `Use Item/Place Block` keybind, Sub Weapons can be
 
 `Sub Weapon Hotkey` defaults to nothing, the user has to bind the hotkey to a button
 
-Dualie Dodge Rolls are activated by jumps, not the `Jump` key, This means Auto-Jump can activated rolls
+Dualie Dodge Rolls are activated when a player is shooting, moving, and jumps. This means Auto-Jump can activate Dodge Rolls
