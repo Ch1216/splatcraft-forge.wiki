@@ -28,6 +28,6 @@ Splatcraft has its own [gamerules](https://minecraft.wiki/w/Game_rule), in-game 
    - Items kept by the game rule is determined by the `#splatcraft:match_items` item tag
 
  - 'waterDamage'
-  - Players with the Water Breathing effect will not take water damage
+   - Players with the Water Breathing effect will not take water damage
 
 
