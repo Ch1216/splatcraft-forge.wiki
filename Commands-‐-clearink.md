@@ -2,6 +2,9 @@
 
 ## Syntax
 
-`/clearink <from> <to>`
+- `/clearink <from> <to>`
 
-`/clearink <stage>`
+- `/clearink <stage>`
+
+# 
+- `<from>`: block_pos and `<to>`: block_pos
