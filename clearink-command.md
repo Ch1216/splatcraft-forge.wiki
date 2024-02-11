@@ -1,4 +1,4 @@
-/clearink is a command that clears ink of a selected area or stage
+/clearink is a command that clears ink of a region of blocks or stage
 
 Syntax
 
