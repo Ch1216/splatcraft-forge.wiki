@@ -1,6 +1,6 @@
 `/stage` is a command that manages stages
 
-# Syntax
+## Syntax
 
 - `/stage ... `
 
