@@ -28,5 +28,8 @@
      - ` ... any`
        > Teleports players to any spawn pad regardless of the player's ink color
      - ` ... color <color>`
-       > Warps you to a spawn pad that matches ink color of the `<color>` argument, regardless of the player's ink color
+       > Teleports to a spawn pad that matches ink color of the `<color>` argument, regardless of the player's ink color
      - ` ... self`
+       > Teleport players to spawn pads matching their ink color
+     - ` ... team <team>`
+       > Teleports players to spawn pads tagged as part of the team specified in `team`
