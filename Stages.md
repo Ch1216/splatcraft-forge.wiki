@@ -20,3 +20,15 @@ The default settings of a stage are the settings of the gamerule they are based 
 | requireInkTank | Whether ink is required to use Splatcraft Weapons |
 | universalInk | Whether players can swim in enemy ink |
 | waterDamage | Whether players are damaged by water |
+
+## Teams
+
+With `/stage teams` stages can have ink colored blocks that are tagged as part of a team,
+With `/replacecolor` one may change the color of all tagged blocks in a stage at once 
+With `/inkcolor` one may change the ink color of a player to match a stages team's ink color
+
+## Other Command intergrations
+
+With `/clearink` one may clear all the ink inside a stage
+with `/scanturf` one may scan all the ink inside a stage and determine a winner of a turf war
+
