@@ -11,9 +11,9 @@
 ## Arguments
 
 - `[<targets>]` entity
-  > Specifies players to change the ink color of, Defaults to exeuter
+  > Specifies players to change the ink color of, Defaults to executer
 
-- `<color>` ink color
+- `<color>` ink_color
   > Specifies the color to change the player's ink color to
 
 - `<stages>` string
