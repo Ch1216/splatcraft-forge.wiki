@@ -1,1 +1,1 @@
-/colorscores ia command that
+`/colorscores` ia command that someone may know how works
