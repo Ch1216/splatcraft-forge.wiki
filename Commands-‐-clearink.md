@@ -2,6 +2,6 @@
 
 ### Syntax
 
-`/clearink <stage>`
-
 `/clearink <from> <to>`
+
+`/clearink <stage>`
