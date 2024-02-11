@@ -16,9 +16,17 @@
   - ` ... teams <stage> ... `
     - ` ... get <teamName>`
       > Displays ink color of a team in chat
-    - ` ... remove <teamName> ... `
+    - ` ... remove <teamName>`
       > Deletes a team from the stages and removes tags from blocks tagged the team
-    - ` ... set <teamName> <teamColor> ... `
+    - ` ... set <teamName> <teamColor>`
       > Creates a team or sets a team's color
 
-  -` ... warp <stage> `
+  - ` ... warp <stage> ... `
+    > Teleports players to a stage evenly
+    - ` ... [<setSpawn>] ... `
+      > Whether a player's spawn should be set to the spawn pad they teleport to. Defaults to false
+     - ` ... any`
+       > Teleports players to any spawn pad regardless of the player's ink color
+     - ` ... color <color>`
+       > Warps you to a spawn pad that matches ink color of the `<color>` argument, regardless of the player's ink color
+     - ` ... self`
