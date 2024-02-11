@@ -2,8 +2,8 @@
 
 ## Syntax
 
-`/colorscore add <color>`
+- `/colorscore add <color>`
 
-`/colorscores remove <color>`
+- `/colorscores remove <color>`
 
-`/colorscores list`
+- `/colorscores list`
