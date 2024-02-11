@@ -30,6 +30,6 @@
       - ` ... color <color>`
         > Teleports players spawn pad that matches ink color of the `<color>` argument, regardless of the player's ink color
       - ` ... self`
-        > Teleport players to spawn pads matching their ownink color. Default argument
+        > Teleport players to spawn pads matching their own ink color. Default argument
       - ` ... team <team>`
         > Teleports players to spawn pads tagged as part of the team specified in `<team>`
