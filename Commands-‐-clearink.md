@@ -6,5 +6,10 @@
 
 - `/clearink <stage>`
 
-# 
+## Arguments
+ 
 - `<from>`: block_pos and `<to>`: block_pos
+  > Specifies 2 corners of the regions to clear ink from
+
+- `<stage>` string
+  > Specifies a stage's region to clear ink from
