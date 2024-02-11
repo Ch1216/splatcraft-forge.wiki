@@ -5,7 +5,21 @@
 - `/inkcolor ... `
 
   - ` ... <color> [<targets>]`
-    > Changes the ink color of the executer or targets to the one specified in `<color>`, Targets defaults to executer
+  - ` ... <stages> <team> [<targets>]`
+    > Changes the ink color of the executer or targets,
 
-  - ` ... <stages> <tean> [<targets>]`
-    > Changes the ink color of the executer or targerts to the one of the specifed stage team, Targets defaults to executer
+## Arguments
+
+- `[<targets>]` entity
+  > Specifies players to change the ink color of, Defaults to exeuter
+
+- `<color>` ink color
+  > Specifies the color to change the player's ink color to
+
+- `<stages>` string
+  > Specifies which stage will the team be from
+
+- `<team>` string
+  > Specifies what stage team's color will the targets be changed to
+
+  
