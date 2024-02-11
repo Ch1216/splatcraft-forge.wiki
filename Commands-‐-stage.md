@@ -21,4 +21,4 @@
     - ` ... set <teamName> <teamColor> ... `
       > Creates a team or sets a team's color
 
-  - warp <stage> 
+  -` ... warp <stage> `
