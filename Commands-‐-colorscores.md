@@ -1,1 +1,1 @@
-`/colorscores` ia command that someone may know how works
+`/colorscores` ia command that "generate new objective criteria according to the specified color"
