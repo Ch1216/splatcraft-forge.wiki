@@ -36,3 +36,5 @@ Since updating to a newer version of Minecraft means that the current one will b
 
 Where can I ask questions?
 Join our community [Discord](https://discord.splatcraft.net/)! You can ask in #questions, and keep up to date with the latest news
+
+Disclaimer: I copied some of the words from inkipedia, please suggest actual disclamers to @chichi16 on Discord or @chichi on Github
