@@ -2,6 +2,8 @@ Splatcraft has Weapons that require ink to use
 
 There's a total of 35 Unique Weapons, 27 Weapon Variants, and 4 Ink Tanks added by the mod. the currently available weapon classes are Shooters, Blasters, Rollers, Brushes, Chargers, Dualies, Sloshers, Splatlings, and Sub Weapons.
 
+## Weapons
+
 ### Shooters
 
 Shooters are used with the `Use Item/Place Block` keybind. They fire small blobs of ink in quick succession
@@ -37,3 +39,9 @@ Splatlings are charged with the `Use Item/Place Block` keybind. Splatlings charg
 ### Sub-Weapons
 
 Sub Weapons are used with the `Use Item/Place Block` keybind, Sub Weapons can be used from anywhere in the inventory using the `Sub Weapon Hotkey`. Sub weapons spread ink uniquely per weapon
+
+## Controls
+
+`Use Item/Place Block` defaults to the Right Button of the mouse
+`Sub Weapon Hotkey` defaults to nothing, the user has to set the keybind to a button
+`Dualie Dodge Rolls` are activated by jumps, not the `Jump` key, This means Auto-Jump can activated rolls
