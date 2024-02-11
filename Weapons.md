@@ -12,4 +12,4 @@ Blaster are used `Use Item/Place Block` keybind, They fire large globs of ink wi
 
 # Rollers
 
-Rollers are used `Use Item/Place Block` keybind, When the keybind is clicked the weapon starts a animation and when it finishes, A large amount of ink is flung from the roller. 
+Rollers are used `Use Item/Place Block` keybind, When the keybind is clicked the weapon starts a animation and when it finishes, a large amount of ink is flung from the roller, when ht
