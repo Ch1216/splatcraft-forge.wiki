@@ -23,7 +23,7 @@ The default settings of a stage are the settings of the gamerule they are based 
 
 ## Teams
 
-With `/stage teams` stages can have ink colored blocks that are tagged as part of a team
+With `/stage teams <stage> set` stages can have blocks that are tagged as part of a team
 
 With `/replacecolor` one may change the color of all tagged blocks in a stage at once
 
