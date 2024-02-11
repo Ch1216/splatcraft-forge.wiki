@@ -1,2 +1,0 @@
-Settings
-brabrbawsbrrasbjr loeawpmt gs
