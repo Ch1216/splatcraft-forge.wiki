@@ -4,12 +4,32 @@ There's a total of 35 Unique Weapons, 27 Weapon Variants, and 4 Ink Tanks added 
 
 # Shooters
 
-Shooters are used `Use Item/Place Block` keybind, They fire small blobs of ink in quick succession
+Shooters are used with the `Use Item/Place Block` keybind. They fire small blobs of ink in quick succession
 
 # Blaster
 
-Blaster are used `Use Item/Place Block` keybind, They fire large globs of ink with a delayed explosion, which have a spherical hitbox and are capable of hitting opponents that are behind a cover.
+Blaster are used with the `Use Item/Place Block` keybind. They fire large globs of ink with a delayed explosion, which have a spherical hitbox and are capable of hitting opponents that are behind a cover.
 
 # Rollers
 
-Rollers are used `Use Item/Place Block` keybind, When the keybind is clicked the weapon starts a animation and when it finishes, a large amount of ink is flung from the roller, when ht
+Rollers are used with the `Use Item/Place Block` keybind, When the keybind is clicked the weapon starts a animation and when it finishes, a large amount of ink is flung from the roller, when held, the roller rolls, inking blocks under the player
+
+# Brushes
+
+Brushes are used with the `Use Item/Place Block` keybind. Brushes are smaller rollers, while typically faster
+
+# Chargers
+
+Chagers charge with the `Use Item/Place Block` keybind. Chargers charge, the longer they are charged the better the shot, they fire fast ink shots in a straight line, if they are fully charged, the charge may be stored for a few seconds while in swim form
+
+# Dualies
+
+Dualies are used with the `Use Item/Place Block` keybind. Dualie Dodge Rolls are used when jumping. Dualies are weapons that are meant to be used both in the main and off hand, their the only weapon than can increse their stats by double wielding, when jumping while shooting with dualies, a player performs a dodge roll, quickly moving them a short distance
+
+# Sloshers
+
+Sloshers are used with the `Use Item/Place Block` keybind. Sloshers lob Ink
+
+# Splatlings
+
+Splatlings are charged with the `Use Item/Place Block` keybind. Splatlings charge, the more time they are charged, the more time they fire for
