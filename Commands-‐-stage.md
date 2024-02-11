@@ -26,7 +26,7 @@
     - ` ... [<setSpawn>] ... `
       > Whether a player's spawn should be set to the spawn pad they teleport to
       - ` ... any`
-        > Teleports players to any spawn pad indiferent of the player's ink color
+        > Teleports players to any spawn pad indifferent of the player's ink color
       - ` ... color <color>`
         > Teleports players spawn pad that matches ink color of the `<color>` argument, regardless of the player's ink color
       - ` ... self`
