@@ -46,4 +46,4 @@ Sub Weapons are used with the `Use Item/Place Block` keybind, Sub Weapons can be
 
 `Sub Weapon Hotkey` defaults to nothing, the user has to bind the hotkey to a button
 
-`Dualie Dodge Rolls` are activated by jumps, not the `Jump` key, This means Auto-Jump can activated rolls
+Dualie Dodge Rolls are activated by jumps, not the `Jump` key, This means Auto-Jump can activated rolls
