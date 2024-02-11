@@ -22,7 +22,7 @@ Splatcraft has its own [gamerules](https://minecraft.wiki/w/Game_rule), in-game 
 | universalInk | Whether players can swim in enemy ink | false
 | waterDamage | Whether players are damaged by water | false
 
-### Additional behavior
+## Additional behavior
 
  - `keepMatchItems`
    - Items kept by the game rule is determined by the `#splatcraft:match_items` item tag
