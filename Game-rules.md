@@ -7,7 +7,7 @@ Splatcraft has its own [gamerules](https://minecraft.wiki/w/Game_rule), in-game 
 | coloredPlayerNames | Whether player's nametag matches their ink color | false
 | dropCrateLoot | Whether Sunken Crates should drop their loot when they are mined and not by inking it open | false
 | infiniteInkInCreative | Whether players in creative need ink or an ink tank to use Splatcraft weapons | true
-| inkableGround | Whether blocks should be able to be inked with splatcraft weapons | true
+| inkableGround | Whether blocks should be inkable with splatcraft weapons | true
 | inkDamageCooldown | Whether ink damage bypasses hurt resistance time | false
 | inkDecay | Whether ink should disapear off blocks | true
 | inkDecayRate | The likelyhood of ink decaying per tick | 3
