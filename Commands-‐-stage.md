@@ -24,7 +24,7 @@
   - ` ... warp <stage> ... `
     > Teleports players to a stage evenly
     - ` ... [<setSpawn>] ... `
-      > Whether a player's spawn should be set to the spawn pad they teleport to. Defaults to false
+      > Whether a player's spawn should be set to the spawn pad they teleport to
       - ` ... any`
         > Teleports players to any spawn pad regardless of the player's ink color
       - ` ... color <color>`
