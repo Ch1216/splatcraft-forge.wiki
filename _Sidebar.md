@@ -1,0 +1,11 @@
+  * [Home](https://github.com/Ch1216/splatcraft-forge/wiki)
+  * Commands
+    * [/replacecolor](https://github.com/Ch1216/splatcraft-forge/wiki/Command--%E2%80%90-replacecolor)
+    * [/clearink](https://github.com/Ch1216/splatcraft-forge/wiki/Commands-%E2%80%90-clearink)
+    * [/colorscores](https://github.com/Ch1216/splatcraft-forge/wiki/Commands-%E2%80%90-colorscores)
+    * [/inkcolor](https://github.com/Ch1216/splatcraft-forge/wiki/Commands-%E2%80%90-inkcolor)
+    * [/stage](https://github.com/Ch1216/splatcraft-forge/wiki/Commands-%E2%80%90-stage)
+  * [Game rules](https://github.com/Ch1216/splatcraft-forge/wiki/Game-rules)
+  * [Stages](https://github.com/Ch1216/splatcraft-forge/wiki/Stages)
+  * [Weapons](https://github.com/Ch1216/splatcraft-forge/wiki/Weapons)
+  * [Credits](https://github.com/Ch1216/splatcraft-forge/wiki/Credits)
