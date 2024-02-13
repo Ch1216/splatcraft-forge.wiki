@@ -21,3 +21,7 @@ Italian translation by [Alessio798](https://github.com/Alessio798)
 Block of Power Eggs texture by rose bushes
 
 Special Thanks to [Andante](https://github.com/andantet) and [seamuskills](https://github.com/seamuskills)
+
+# Wiki Credits
+
+Thanks to [Chichi](https://github.com/Ch1216) for contributing on the wiki
