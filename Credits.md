@@ -14,7 +14,7 @@ Simplified Chinese translation by White Mind
 
 Spanish translation by Cibernet and [Chichi](https://github.com/Ch1216)
 
-Russian translation by [jskces](https://github.com/jskces)
+Russian translation by [jskces](https://github.com/jskces) and Octol1ttle
 
 Italian translation by [Alessio798](https://github.com/Alessio798)
 
