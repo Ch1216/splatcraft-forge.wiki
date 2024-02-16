@@ -6,7 +6,7 @@ Programming and Design by [Cibernet](https://github.com/Cibernet83) and [Octol1t
 
 Models by Cibernet & [JustHatless](https://twitter.com/JustHatless)
 
-French translation by [Flyse](https://twitter.com/FlyseSplatoon) and [Este77](https://twitter.com/PKSmash9)
+French translation by [Flyse](https://twitter.com/FlyseSplatoon), [Este77](https://twitter.com/PKSmash9), [NXSonic64](https://www.youtube.com/channel/UChKJa9FL7T2xs3kiV-6RMZw), and [KetcorGaming](https://www.youtube.com/channel/UCdi6os_ku37TX--QoqmIVkw)
 
 Portuguese translation by gatoazulado
 
