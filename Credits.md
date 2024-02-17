@@ -18,7 +18,7 @@ Russian translation by [jskces](https://github.com/jskces) and Octol1ttle
 
 Italian translation by [Alessio798](https://github.com/Alessio798)
 
-Block of Power Eggs texture by rose bushes
+Block of Power Eggs texture by [rose bushes](https://twitter.com/rose_bushes_)
 
 Special Thanks to [Andante](https://github.com/andantet) and [seamuskills](https://github.com/seamuskills)
 
